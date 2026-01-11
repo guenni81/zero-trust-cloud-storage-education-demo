@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ZeroTrust.CloudStorage.Demo/ZeroTrust.CloudStorage.Demo.csproj" />
+    <Project Path="src/ZeroTrust.CloudStorage.Demo.Tests/ZeroTrust.CloudStorage.Demo.Tests.csproj" />
+  </Folder>
+</Solution>
